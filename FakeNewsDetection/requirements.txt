@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+scikit-learn==1.7.2
+pandas
+numpy
+joblib
+python-multipart
+pillow
+pytesseract
+python-dotenv
+faiss-cpu
+sentence-transformers
+google-generativeai
+langsmith
+openai

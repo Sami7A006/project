@@ -1,0 +1,274 @@
+[
+  {
+    "op": "predict-text",
+    "query": "National highway agency opened an additional service lane to reduce peak-hour congestion.",
+    "prediction": "REAL",
+    "confidence": 0.582278280658374,
+    "ts": "2026-06-23T13:16:12.470852Z"
+  },
+  {
+    "op": "predict-text",
+    "start": "2026-06-23T13:16:11.796296Z",
+    "meta": {
+      "text_len": 89
+    },
+    "events": [],
+    "status": "ok",
+    "end": "2026-06-23T13:16:12.472844Z"
+  },
+  {
+    "op": "predict-text",
+    "query": "US partially lifts Iran oil sanctions amid \u2018encouraging\u2019 talks",
+    "prediction": "REAL",
+    "confidence": 0.6811570467636932,
+    "ts": "2026-06-23T13:18:03.516252Z"
+  },
+  {
+    "op": "predict-text",
+    "start": "2026-06-23T13:18:03.495767Z",
+    "meta": {
+      "text_len": 62
+    },
+    "events": [],
+    "status": "ok",
+    "end": "2026-06-23T13:18:03.518879Z"
+  },
+  {
+    "op": "predict-text",
+    "query": "The city council approved a new park today.",
+    "prediction": "FAKE",
+    "confidence": 0.24696925177521936,
+    "ts": "2026-06-23T13:18:42.455520Z"
+  },
+  {
+    "op": "predict-text",
+    "start": "2026-06-23T13:18:42.453079Z",
+    "meta": {
+      "text_len": 43
+    },
+    "events": [],
+    "status": "ok",
+    "end": "2026-06-23T13:18:42.468327Z"
+  },
+  {
+    "op": "predict-text",
+    "query": "Bombay High Court quashes rape FIR, directs police to note complainant's history",
+    "prediction": "FAKE",
+    "confidence": 0.29846202837649494,
+    "ts": "2026-06-23T13:22:11.541385Z"
+  },
+  {
+    "op": "predict-text",
+    "start": "2026-06-23T13:22:11.538722Z",
+    "meta": {
+      "text_len": 80
+    },
+    "events": [],
+    "status": "ok",
+    "end": "2026-06-23T13:22:11.543306Z"
+  },
+  {
+    "op": "predict-text",
+    "query": "The city council approved a new park today.",
+    "prediction": "REAL",
+    "confidence": 0.24696925177521936,
+    "ts": "2026-06-23T13:25:25.647496Z"
+  },
+  {
+    "op": "predict-text",
+    "start": "2026-06-23T13:25:24.107608Z",
+    "meta": {
+      "text_len": 43
+    },
+    "events": [],
+    "status": "ok",
+    "end": "2026-06-23T13:25:25.649396Z"
+  },
+  {
+    "op": "predict-text",
+    "query": "The city council approved a new park today.",
+    "prediction": "REAL",
+    "confidence": 0.24696925177521936,
+    "ts": "2026-06-23T13:29:20.897386Z"
+  },
+  {
+    "op": "predict-text",
+    "start": "2026-06-23T13:29:19.531206Z",
+    "meta": {
+      "text_len": 43
+    },
+    "events": [],
+    "status": "ok",
+    "end": "2026-06-23T13:29:20.898541Z"
+  },
+  {
+    "op": "predict-text",
+    "query": "Testing OpenAI explanation",
+    "prediction": "REAL",
+    "confidence": 0.2691985168706935,
+    "ts": "2026-06-23T13:33:21.695799Z"
+  },
+  {
+    "op": "predict-text",
+    "start": "2026-06-23T13:33:21.690471Z",
+    "meta": {
+      "text_len": 26
+    },
+    "events": [],
+    "status": "ok",
+    "end": "2026-06-23T13:33:21.698821Z"
+  },
+  {
+    "op": "predict-text",
+    "query": "Forward says nationwide internet shutdown starts tomorrow, yet no telecom or ministry advisory exists.",
+    "prediction": "REAL",
+    "confidence": 0.4873362315201275,
+    "ts": "2026-06-23T13:33:56.952971Z"
+  },
+  {
+    "op": "predict-text",
+    "start": "2026-06-23T13:33:56.948061Z",
+    "meta": {
+      "text_len": 102
+    },
+    "events": [],
+    "status": "ok",
+    "end": "2026-06-23T13:33:56.990945Z"
+  },
+  {
+    "op": "predict-text",
+    "query": "FCRA Rules tightened: NGOs must declare social media accounts, stick to specified activities; political content barred",
+    "prediction": "REAL",
+    "confidence": 0.5744222053363183,
+    "ts": "2026-06-23T13:34:27.366390Z"
+  },
+  {
+    "op": "predict-text",
+    "start": "2026-06-23T13:34:27.360902Z",
+    "meta": {
+      "text_len": 118
+    },
+    "events": [],
+    "status": "ok",
+    "end": "2026-06-23T13:34:27.480708Z"
+  },
+  {
+    "op": "predict-text",
+    "query": "FCRA Rules tightened: NGOs must declare social media accounts, stick to specified activities; political content barred",
+    "prediction": "REAL",
+    "confidence": 0.5744222053363183,
+    "ts": "2026-06-23T13:34:30.511199Z"
+  },
+  {
+    "op": "predict-text",
+    "start": "2026-06-23T13:34:30.490749Z",
+    "meta": {
+      "text_len": 118
+    },
+    "events": [],
+    "status": "ok",
+    "end": "2026-06-23T13:34:30.546454Z"
+  },
+  {
+    "op": "predict-text",
+    "query": "FCRA Rules tightened: NGOs must declare social media accounts, stick to specified activities; political content barred",
+    "prediction": "FAKE",
+    "confidence": 0.5744222053363183,
+    "ts": "2026-06-23T13:34:33.983403Z"
+  },
+  {
+    "op": "predict-text",
+    "start": "2026-06-23T13:34:33.959115Z",
+    "meta": {
+      "text_len": 118
+    },
+    "events": [],
+    "status": "ok",
+    "end": "2026-06-23T13:34:34.263534Z"
+  },
+  {
+    "op": "predict-text",
+    "query": "FCRA Rules tightened: NGOs must declare social media accounts, stick to specified activities; political content barred",
+    "prediction": "REAL",
+    "confidence": 0.5744222053363183,
+    "ts": "2026-06-23T13:34:40.336838Z"
+  },
+  {
+    "op": "predict-text",
+    "start": "2026-06-23T13:34:40.320311Z",
+    "meta": {
+      "text_len": 118
+    },
+    "events": [],
+    "status": "ok",
+    "end": "2026-06-23T13:34:40.537738Z"
+  },
+  {
+    "op": "predict-text",
+    "query": "Scientists discover shocking viral cure guaranteed to work",
+    "prediction": "FAKE",
+    "confidence": 0.17118247177014087,
+    "ts": "2026-06-23T13:39:02.381623Z"
+  },
+  {
+    "op": "predict-text",
+    "start": "2026-06-23T13:39:02.374500Z",
+    "meta": {
+      "text_len": 58
+    },
+    "events": [],
+    "status": "ok",
+    "end": "2026-06-23T13:39:02.384446Z"
+  },
+  {
+    "op": "predict-text",
+    "query": "Scientists discover shocking viral cure guaranteed to work",
+    "prediction": "FAKE",
+    "confidence": 0.17118247177014087,
+    "ts": "2026-06-23T13:52:27.848822Z"
+  },
+  {
+    "op": "predict-text",
+    "start": "2026-06-23T13:52:27.180237Z",
+    "meta": {
+      "text_len": 58
+    },
+    "events": [],
+    "status": "ok",
+    "end": "2026-06-23T13:52:27.851473Z"
+  },
+  {
+    "op": "predict-text",
+    "query": "Reuters reports central bank kept policy rates unchanged in scheduled briefing",
+    "prediction": "REAL",
+    "confidence": 0.75,
+    "ts": "2026-06-23T13:56:06.848388Z"
+  },
+  {
+    "op": "predict-text",
+    "start": "2026-06-23T13:55:41.440407Z",
+    "meta": {
+      "text_len": 78
+    },
+    "events": [],
+    "status": "ok",
+    "end": "2026-06-23T13:56:06.850162Z"
+  },
+  {
+    "op": "predict-text",
+    "query": "Fire department conducted a mock evacuation drill in a multi-storey market complex.",
+    "prediction": "REAL",
+    "confidence": 0.4199534987090234,
+    "ts": "2026-06-23T13:59:26.658323Z"
+  },
+  {
+    "op": "predict-text",
+    "start": "2026-06-23T13:59:23.832741Z",
+    "meta": {
+      "text_len": 83
+    },
+    "events": [],
+    "status": "ok",
+    "end": "2026-06-23T13:59:26.670316Z"
+  }
+]
